@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Telesecundaria "Ignacio Manuel Altamirano"</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="preload">
+    <div class="top-bar">
+        <div class="escudo-movil">
+            <img src="img/escudo.png" alt="Escudo de la institución">
+        </div>
+        <div class="top-links">
+            <div class="dropdown">
+                <button class="dropbtn">Conócenos <i class="fas fa-chevron-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="#" data-section="directorio">Directorio</a>
+                    <a href="#" data-section="historia">Historia</a>
+                    <a href="#" data-section="mision-vision">Misión y Visión</a>
+                </div>
+            </div>
+            <a href="#noticias">Noticias</a>
+            <a href="#contacto">Contacto</a>
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="escudo-desktop">
+            <img src="img/escudo.png" alt="Escudo de la institución">
+        </div>
+        <div class="titulo-header">
+            <h1>Escuela Telesecundaria "Ignacio Manuel Altamirano"</h1>
+            <p>CCT. 12DTV0368E</p>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <h1>Mi Proyecto con Carrusel</h1>
+        
+        <!-- Carrusel que incluye el video -->
+        <div class="carrusel-contenedor">
+            <div class="carrusel">
+                <!-- Slide con el video de presentación -->
+                <div class="slide">
+                    <iframe src="video/bienvenida.mp4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <div class="leyenda">Video de presentación de nuestro proyecto</div>
+                </div>
+                <!-- Slides adicionales -->
+                <div class="slide">
+                    <img src="img/actividad5.jpg" alt="Tecnología">
+                    <div class="leyenda">Nuestra tecnología innovadora</div>
+                </div>
+                <div class="slide">
+                    <img src="img/actividad4.jpg" alt="Equipo">
+                    <div class="leyenda">Nuestro equipo de trabajo</div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <h2>Información importante</h2>
+                        <p>Este es un slide con contenido HTML personalizado. Puedes agregar cualquier elemento aquí.</p>
+
+            <button onclick="alert('¡Hola!')">Haz clic</button>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carrusel-btn prev">&#10094;</button>
+            <button class="carrusel-btn next">&#10095;</button>
+            
+            <div class="indicadores">
+                <span class="indicador activo"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+            </div>
+        </div>
+    </div>
+
+            <section class="gallery">
+                <div class="gallery-container">
+                    <div class="gallery-item">
+                        <img src="img/actividad1.jpg" alt="Actividad escolar 1" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/actividad2.jpg" alt="Actividad escolar 2" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/actividad3.jpg" alt="Actividad escolar 3" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/actividad4.jpg" alt="Actividad escolar 4" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/actividad5.jpg" alt="Actividad escolar 5" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <section class="descripcion-escuela">
+                <div class="descripcion-container">
+                    <div class="imagen-descripcion">
+                        <img src="img/escuela.jpg" alt="Imagen de la escuela" loading="lazy">
+                    </div>
+                    <div class="texto-descripcion">
+                        <h2>Nuestra Institución</h2>
+                        <p>Somos una escuela comprometida con la educación integral de nuestros estudiantes, formando jóvenes responsables y preparados para el futuro.</p>
+                    </div>
+                </div>
+            </section>
+
+            <main>
+                <section id="noticias" class="content-section">
+                    <h2>Noticias</h2>
+                    <div class="content-grid">
+                        <div class="content-card">
+                            <h3>Últimas noticias</h3>
+                            <p>Mantente informado sobre lo que sucede en nuestra institución.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="calendario" class="content-section">
+                    <h2>Calendario Académico</h2>
+                    <div class="content-grid">
+                        <div class="content-card">
+                            <h3>Fechas importantes</h3>
+                            <p>Consulta nuestras fechas clave del ciclo escolar.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="eventos" class="content-section">
+                    <h2>Eventos</h2>
+                    <div class="content-grid">
+                        <div class="content-card">
+                            <h3>Próximos eventos</h3>
+                            <p>Participa en nuestras actividades escolares.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="redes-sociales-section">
+                    <h2>Síguenos en redes sociales</h2>
+                    <div class="redes-container">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </section>
+
+                <section class="inscripciones">
+                    <h2>Mantente atento para nuevas inscripciones</h2>
+                    <a href="#formulario-inscripcion" class="btn-registro">Registro</a>
+                </section>
+            </main>
+        </section>
+
+        <!-- Secciones del menú desplegable -->
+        <section id="historia-content" class="menu-content" style="display: none;">
+            <div class="content-container">
+                <h2>Historia de Nuestra Institución</h2>
+                <div class="content-text">
+                    <p>La Escuela Telesecundaria "Ignacio Manuel Altamirano" fue fundada en el año 1994 en Linda Vista, municipio de san Miguel Totolapan, Guerrero, con el objetivo de brindar educación de calidad a los jóvenes de nuestra comunidad. Iniciamos nuestras actividades con poca infraestructura y un pequeño grupo de docentes comprometidos con la educación.</p>
+                    <p>Con el paso de los años, hemos crecido tanto en infraestructura como en prestigio, convirtiéndonos en una de las instituciones educativas más importantes de la región. Nuestros egresados han destacado en diversos ámbitos profesionales, lo que nos llena de orgullo.</p>
+                    <p>Durante los últimos años hemos implementado tecnología educativa que nos ha permitido modernizar nuestras instalaciones y métodos de enseñanza, adaptándonos a las necesidades del siglo XXI.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mision-vision-content" class="menu-content" style="display: none;">
+            <div class="content-container">
+                <div class="mision-section">
+                    <h2>Misión</h2>
+                    <div class="content-text">
+                        <p>Nuestra misión es formar jóvenes integrales mediante una educación de calidad que fomente valores, conocimientos y habilidades para la vida, preparándolos para enfrentar los retos del futuro con responsabilidad y compromiso social.</p>
+                    </div>
+                </div>
+                <div class="vision-section">
+                    <h2>Visión</h2>
+                    <div class="content-text">
+                        <p>Ser reconocidos como la institución educativa líder en nuestra región, destacando por la excelencia académica, la formación en valores y el uso innovador de la tecnología, contribuyendo al desarrollo de una sociedad más justa y equitativa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="directorio-content" class="menu-content" style="display: none;">
+            <div class="content-container">
+                <h2>Directorio</h2>
+                <div class="directorio-info">
+                    <div class="directorio-imagen">
+                        <img src="img/director.jpg" alt="Director de la institución" loading="lazy">
+                    </div>
+                    <div class="directorio-datos">
+                        <h3>Prof. J. Carmen Zarate Vega</h3>
+                        <p><strong>Cargo:</strong> Director</p>
+                        <p><strong>Teléfono:</strong> (123) 456-7890</p>
+                        <p><strong>Correo electrónico:</strong> director@telesecundaria.edu.mx</p>
+                        <p><strong>Horario de atención:</strong> Lunes a Viernes de 8:00 a 14:00 hrs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Escuela Telesecundaria "Ignacio Manuel Altamirano". Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
